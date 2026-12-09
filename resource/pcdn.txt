@@ -13,6 +13,9 @@ p2pupdate.gamedl.qq.com
 p2pupgrade.gamedl.qq.com
 tp2p.kg.qq.com
 stun.qqlive.qq.com
+ad.tencentmusic.com
+adcdn.tencentmusic.com
+adcdn6.tencentmusic.com
 
 # 斗鱼
 p2pchunk-hw.douyucdn.cn
